@@ -1,7 +1,7 @@
 
-@import "tailwindcss";
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
 /* ========================================
    1. GLOBAL SETTINGS
 ======================================== */
@@ -718,8 +718,13 @@ button {
   }
 
   .location-badge {
-    right: -15px;
-  }
+  right: 5px;
+  bottom: 100px;
+  width: 82px;
+  height: 82px;
+  z-index: 5;
+  flex-shrink: 0;
+}
 
   .content-section {
     padding: 70px 6%;
