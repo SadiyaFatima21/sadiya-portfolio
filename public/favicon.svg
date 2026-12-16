@@ -1,43 +1,10 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 330 675 780">
-  <rect width="675" height="1200" fill="#fff"/>
-
-  <!-- Graduation cap -->
-  <path d="M170 410 L445 344 L675 490 L290 559 Z" fill="#000"/>
-  <path d="M290 559 Q380 530 500 580 L518 618 Q400 552 285 585 Z" fill="#000"/>
-  <path d="M518 490 L540 490 L628 682 L615 700 Z" fill="#000"/>
-  <path d="M610 677 Q628 680 640 697 L655 750 L627 760 L615 710 Z" fill="#000"/>
-  <path d="M610 678 Q620 668 635 675 L643 689 L625 704 Z" fill="#000"/>
-
-  <!-- Laptop screen -->
-  <path d="M235 575 L505 610 L440 887 L175 783 Z"
-        fill="#000" stroke="#000" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M249 590 L488 621 L428 862 L192 775 Z" fill="#fff"/>
-
-  <!-- Laptop keyboard base -->
-  <path d="M175 783 L440 887 L435 906 L177 1070 L15 880 Z"
-        fill="#000" stroke="#000" stroke-width="5" stroke-linejoin="round"/>
-
-  <!-- Keyboard area -->
-  <path d="M185 796 L412 885 L337 940 L105 858 Z" fill="#fff"/>
-
-  <defs>
-    <pattern id="keys" width="25" height="20" patternUnits="userSpaceOnUse">
-      <rect x="2" y="2" width="20" height="14" rx="2" fill="#000"/>
-    </pattern>
-  </defs>
-
-  <path d="M185 796 L412 885 L337 940 L105 858 Z"
-        fill="url(#keys)"/>
-
-  <!-- Trackpad -->
-  <path d="M145 880 L255 923 L195 967 L83 916 Z"
-        fill="#fff" stroke="#000" stroke-width="5"/>
-
-  <!-- Laptop front edge -->
-  <path d="M15 880 L177 1070 L435 906 L430 923 L175 1090 L12 890 Z"
-        fill="#000" stroke="#000" stroke-width="4"/>
-
-  <!-- Small laptop detail -->
-  <path d="M235 1040 L255 1045 L245 1055 Z" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#171714"/>
+  <text x="32" y="43"
+        font-family="Georgia, serif"
+        font-size="28"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="#e8afb3">SF</text>
 </svg>
